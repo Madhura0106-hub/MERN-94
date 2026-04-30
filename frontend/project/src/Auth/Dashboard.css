@@ -1,0 +1,47 @@
+/* Background */
+.dashboard-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff4b2b, #b31217); /* red gradient */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card */
+.dashboard-card {
+  width: 380px;
+  padding: 30px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* User info */
+.user-info {
+  margin-bottom: 20px;
+}
+
+/* Button */
+.logout-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ff3b3b, #c20000); /* red button */
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.logout-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #c20000, #7a0000);
+  box-shadow: 0 5px 15px rgba(255, 0, 0, 0.5);
+}
